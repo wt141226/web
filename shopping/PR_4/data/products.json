@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Headphones", "category": "electronics", "price": 999, "icon": "🎧", "desc": "Comfortable wireless headphones with clear sound." },
+  { "id": 2, "name": "Smart Watch", "category": "electronics", "price": 1499, "icon": "⌚", "desc": "Tracks time, steps, and daily activity." },
+  { "id": 3, "name": "Book", "category": "books", "price": 299, "icon": "📚", "desc": "An interesting reading book for everyone." },
+  { "id": 4, "name": "T-Shirt", "category": "fashion", "price": 499, "icon": "👕", "desc": "Comfortable cotton T-shirt." },
+  { "id": 5, "name": "Bag", "category": "fashion", "price": 799, "icon": "👜", "desc": "Durable everyday backpack with spacious compartments." },
+  { "id": 6, "name": "Mouse", "category": "electronics", "price": 399, "icon": "🖱️", "desc": "Smooth optical computer mouse with ergonomic grip." }
+]

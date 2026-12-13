@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy - Checkout</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>🛍️ ShopEasy</h1>
+        <h2>Checkout Page</h2>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="products.html">Products</a> |
+        <a href="cart.html">Cart</a> |
+        <a href="checkout.html">Checkout</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section>
+
+        <h2>Customer Details</h2>
+
+        <form>
+
+            <label>Full Name:</label><br>
+            <input type="text" name="name"
+            placeholder="Enter your name"
+            minlength="3" required>
+            <br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"
+            placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Mobile Number:</label><br>
+            <input type="tel" name="mobile"
+            pattern="[0-9]{10}"
+            placeholder="Enter 10 digit number" required>
+            <br><br>
+
+            <label>Address:</label><br>
+            <textarea name="address"
+            placeholder="Enter your address"
+            minlength="10" required></textarea>
+            <br><br>
+
+            <label>City:</label><br>
+            <input type="text" name="city" required>
+            <br><br>
+
+            <label>PIN Code:</label><br>
+            <input type="text" name="pincode"
+            pattern="[0-9]{6}"
+            placeholder="Enter 6 digit PIN code" required>
+            <br><br>
+
+            <label>Payment Method:</label><br>
+
+            <select name="payment" required>
+                <option value="">Select Payment Method</option>
+                <option value="cod">Cash on Delivery</option>
+                <option value="upi">UPI</option>
+                <option value="card">Credit/Debit Card</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Place Order</button>
+
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>Copyright © 2026 ShopEasy</p>
+    </footer>
+
+</body>
+</html>

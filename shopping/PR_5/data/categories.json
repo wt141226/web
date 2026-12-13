@@ -1,0 +1,6 @@
+[
+    { "value": "all", "label": "All Products" },
+    { "value": "electronics", "label": "Electronics" },
+    { "value": "fashion", "label": "Fashion" },
+    { "value": "books", "label": "Books" }
+]

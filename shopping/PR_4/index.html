@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shopping Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadProducts(true)">
+    <center><header>
+        <div class="logo">🛍️ ShopEasy Portal</div>
+        <nav><a href="index.html">Home</a> | <a href="products.html">Products</a> | <a href="cart.html">Cart</a> | <a href="checkout.html">Checkout</a> | <a href="contact.html">Contact</a></nav>
+    </header></center><hr>
+
+    <main>
+        <center>
+            <div class="banner"><h2>Discover Quality Products</h2><p>Your one-stop shop for electronics, fashion, and books.</p></div>
+            <div class="filter-section">
+                <label for="categoryFilter">Filter by Category: </label>
+                <select id="categoryFilter" onchange="filterProducts()"></select>
+            </div>
+        </center><hr>
+
+        <center><div class="product-grid" id="productGrid">Loading products...</div></center>
+    </main><hr>
+
+    <center><footer><p>&copy; 2026 ShopEasy | Smart Shopping Website Portal</p></footer></center>
+    <script src="script.js"></script>
+</body>
+</html>

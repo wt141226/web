@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Smart Shopping Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center><header>
+        <div class="logo">🛍️ ShopEasy Portal</div>
+        <nav><a href="index.html">Home</a> | <a href="products.html">Products</a> | <a href="cart.html">Cart</a> | <a href="checkout.html">Checkout</a> | <a href="contact.html">Contact</a></nav>
+    </header></center><hr>
+
+    <main><center><div class="form-container">
+        <h2>Send an Enquiry</h2>
+        <form id="enquiryForm" onsubmit="validateEnquiry(event)">
+            <div class="input-group"><input type="email" id="enqEmail" placeholder="Email Address"><span class="error-msg" id="emailErr"></span></div><br>
+            <div class="input-group"><textarea id="enqMessage" placeholder="Your Query/Message..."></textarea><span class="error-msg" id="msgErr"></span></div><br>
+            <button type="submit" class="btn-action w-100">Submit Enquiry</button>
+        </form>
+        <p id="enqSuccess" class="success-msg hidden">We have received your enquiry!</p>
+    </div></center></main><hr>
+
+    <center><footer><p>&copy; 2026 ShopEasy | Smart Shopping Website Portal</p></footer></center>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact - D. Y. Patil College of Engineering</title>
+</head>
+<body>
+    <center>
+
+        <header>
+            <h1>D. Y. Patil College of Engineering, Akurdi</h1>
+            <h2>Contact Us</h2>
+        </header>
+        
+        <nav>
+            <a href="index.html">Home</a> 
+            <a href="departments.html">Departments</a> 
+            <a href="faculty.html">Faculty</a> 
+            <a href="admissions.html">Admissions</a> 
+            <a href="contact.html">Contact</a>
+        </nav>
+    </center>
+
+    <hr>
+
+    <section>
+        <article>
+
+            <h2>College Address</h2>
+
+            <p>
+                D. Y. Patil College of Engineering,<br>
+                Sector 29, Nigdi Pradhikaran,<br>
+                Akurdi, Pune - 411044
+            </p>
+
+            <p>
+                <strong>Email:</strong> info@dypcoeakurdi.ac.in
+            </p>
+
+            <p>
+                <strong>Phone:</strong> 020-27653054
+            </p>
+
+        </article>
+    </section>
+
+    <hr>
+
+    <section>
+        <article>
+
+            <h2>Student Enquiry Form</h2>
+
+            <form>
+
+                <label>Full Name:</label><br>
+                <input type="text"
+                       name="name"
+                       placeholder="Enter your name"
+                       minlength="3"
+                       required>
+                <br><br>
+
+                <label>Email:</label><br>
+                <input type="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+                <br><br>
+
+                <label>Mobile Number:</label><br>
+                <input type="tel"
+                       name="mobile"
+                       placeholder="9876543210"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       required>
+                <br><br>
+
+                <label>Department:</label><br>
+                <select required>
+                    <option value="">Select Department</option>
+                    <option>Artificial Intelligence & Data Science</option>
+                    <option>Computer Engineering</option>
+                    <option>Information Technology</option>
+                    <option>Electronics & Telecommunication</option>
+                    <option>Mechanical Engineering</option>
+                    <option>Civil Engineering</option>
+                </select>
+                <br><br>
+
+                <label>Gender:</label><br>
+                <input type="radio" name="gender" required> Male
+                <input type="radio" name="gender"> Female
+                <br><br>
+
+                <label>Message:</label><br>
+                <textarea
+                    rows="5"
+                    cols="40"
+                    placeholder="Enter your enquiry"
+                    required></textarea>
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </form>
+
+        </article>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 D. Y. Patil College of Engineering, Akurdi</p>
+    </footer>
+
+</body>
+</html>

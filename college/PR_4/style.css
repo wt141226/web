@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f6f8;
+    color: #2b3440;
+    line-height: 1.6;
+}
+
+header, footer {
+    background: #163a5f;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+}
+
+nav {
+    background: #235789;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav a:hover { text-decoration: underline; }
+
+section {
+    margin: 20px auto;
+    max-width: 900px;
+    padding: 0 16px;
+}
+
+article {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+h2, #department-faculty summary { color: #163a5f; }
+h2 { margin-top: 0; }
+table { width: 100%; border-collapse: collapse; }
+
+input, select, textarea {
+    padding: 8px;
+    width: 90%;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+.department-select { width: 200px; }
+
+@media (max-width: 600px) {
+    nav a { display: block; margin: 6px 0; }
+}
+
+#department-faculty details {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #d5dde5;
+    border-radius: 4px;
+}

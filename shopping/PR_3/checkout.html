@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Smart Shopping Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center><header>
+        <div class="logo">🛍️ ShopEasy Portal</div>
+        <nav><a href="index.html">Home</a> | <a href="products.html">Products</a> | <a href="cart.html">Cart</a> | <a href="checkout.html">Checkout</a> | <a href="contact.html">Contact</a></nav>
+    </header></center><hr>
+
+    <main><center><div class="cart-container">
+        <div class="cart-items-section">
+            <h2>Order Summary</h2>
+            <table border="1" cellpadding="8" cellspacing="0" id="orderSummary">
+                <tr><th>Item</th><th>Amount</th></tr><tr><td>Headphones</td><td>₹999</td></tr>
+            </table><br>
+            <table border="1" cellpadding="8" cellspacing="0" id="priceBreakdown">
+                <tr><th>Price Breakdown</th><th>Amount</th></tr><tr><td>Subtotal</td><td>₹999</td></tr><tr><td>Delivery</td><td>₹50</td></tr><tr><th>Total</th><th>₹1049</th></tr>
+            </table>
+        </div><hr>
+
+        <div class="checkout-section">
+            <h2>Checkout Details</h2>
+            <form id="checkoutForm" onsubmit="validateCheckout(event)">
+                <div class="input-group"><input type="text" id="custName" placeholder="Full Name"><span class="error-msg" id="nameErr"></span></div><br>
+                <div class="input-group"><textarea id="custAddress" placeholder="Delivery Address"></textarea><span class="error-msg" id="addressErr"></span></div><br>
+                <button type="submit" class="btn-action w-100">Confirm Order</button>
+            </form>
+            <p id="successMsg" class="success-msg hidden">Order placed successfully!</p>
+        </div>
+    </div></center></main><hr>
+
+    <center><footer><p>&copy; 2026 ShopEasy | Smart Shopping Website Portal</p></footer></center>
+    <script src="script.js"></script>
+</body>
+</html>

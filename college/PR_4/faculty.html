@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Faculty - D. Y. Patil College of Engineering</title>
+</head>
+
+<body>
+    <center>
+        <header>
+            <h1>D. Y. Patil College of Engineering, Akurdi</h1>
+            <h2>Faculty Directory</h2>
+        </header>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="departments.html">Departments</a>
+            <a href="faculty.html">Faculty</a>
+            <a href="admissions.html">Admissions</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </center>
+    <hr>
+
+    <section>
+        <article>
+            <label for="department-select"><strong>Select Department:</strong></label><br><br>
+            
+            <!-- Inline JavaScript -->
+            <select id="department-select" class="department-select" onchange="loadFaculty()">
+                <option value="">-- Choose Department --</option>
+                <option value="aids">Artificial Intelligence & Data Science</option>
+                <option value="comp">Computer Engineering</option>
+                <option value="it">Information Technology</option>
+            </select>
+        </article>
+    </section>
+
+    <section>
+        <article id="department-faculty">
+            <p>Please select a department above to view faculty members.</p>
+        </article>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 D. Y. Patil College of Engineering, Akurdi</p>
+    </footer>
+
+    <!-- Internal JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
